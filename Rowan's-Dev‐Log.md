@@ -41,6 +41,7 @@ Challenges:
 # MILESTONE 4
 ## FEB 24th, 2025, Time Spent: 30 mins
 For this week's update, we had Reading Week, and due to the amount of work we've had the last while, we all needed the break. As such, we did not get a lot done, but we did have a meeting to discuss the feedback received from the Alpha Presentation! Next steps were decided as follows:
+
 GENERAL
 * More specific with our details for Beta
 
