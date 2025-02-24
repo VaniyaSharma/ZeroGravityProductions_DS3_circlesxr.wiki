@@ -1,3 +1,22 @@
+# Milestone 4
+### Brief Overview:
+This week we had reading week, and we we're busy and did not get much done, but we had a meeting and talked about the feedback from the proposal and alpha presentation, and discussed goals for next week. 
+
+### Successes:
+We all needed the rest, so did not complete as many tasks, but we had a good meeting.
+
+### Challenges:
+We did not really deal with a challenge.
+
+### Number of hours:
+About 30 min.
+
+### Piece of media:
+- Our next steps for the upcoming week:
+
+![image](https://github.com/user-attachments/assets/d2b5735c-04ea-4244-b190-fe439f8aec41)
+
+***
 # Milestone 3
 ### Brief Overview:
 Our team assigned different tasks to 3 programmers and 3 modelers and we have been working on them the past week. We talked more about how we want the environment to look like in our project and certain architecture types. 
