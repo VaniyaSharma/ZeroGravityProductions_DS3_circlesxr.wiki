@@ -36,3 +36,23 @@ Challenges:
 ![HousesConceptArt](https://github.com/user-attachments/assets/c06afe71-8f7a-4fbf-aec2-ca1fa4ab6dce)
 ![HousesBaseForm](https://github.com/user-attachments/assets/7e5dc1e9-c43c-4f45-b54a-f946c4474605)
 ![HousesBaseForm2](https://github.com/user-attachments/assets/81c130c3-5dc0-415e-8bca-a4e527218448)
+
+***
+# MILESTONE 4
+## FEB 24th, 2025, Time Spent: 30 mins
+For this week's update, we had Reading Week, and due to the amount of work we've had the last while, we all needed the break. As such, we did not get a lot done, but we did have a meeting to discuss the feedback received from the Alpha Presentation! Next steps were decided as follows:
+* More specific with our details for Beta
+* PROGRAMMING:
+** Get collision system fully done
+** Import models properly
+** Scene transitions
+* ART
+** Designs for objects in experiences
+** Sci fi houses
+** Start to modeling objects, if we finish the designs
+
+Successes:
+* Not much. We all needed the break, so we're going back to this in a much better mindset, so I guess that is a success
+
+Challenges:
+* Due to schedules and workloads, its hard to accurately predict what we are going to be able to get done for next milestone
