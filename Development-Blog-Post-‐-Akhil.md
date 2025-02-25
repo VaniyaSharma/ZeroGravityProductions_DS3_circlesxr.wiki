@@ -67,3 +67,28 @@ Current challenges
 
 ## 1 piece of media
 [WorldBorderTest](https://gyazo.com/0b15be2e09a36f3ce73d70f7345bf15a)
+
+***
+
+***
+
+# **Milestone 4**
+
+## Introduction 
+This week focused on looking through the feedback after the alpha presentation. Me and the group discussed the possible solutions to the potential issues in the feedback and future tasks.
+
+I also injured my ankle badly and currently in the hospital so I couldn't get much done.
+
+## Challenges 
+Current challenges 
+- Still working on the physics collision, current possible solution would be using nav-meshes. And I guess my injury.
+
+## Successes 
+- None at the moment
+
+## Number of hours spent on the project:
+
+1 hour - Discord Call
+
+## 1 piece of media
+None to proivde
