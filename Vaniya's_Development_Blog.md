@@ -97,10 +97,10 @@ https://www.youtube.com/watch?v=3OAAf2Eo1Gs
 # **Milestone 3**
 ## February 25th, 2025, Hours Spent: 30 mins (appromiately)
 
-For this weeks milestone, we were not able to get much done due to workload, submission deadline and on the fact that it was ready week. However, our team discussed on the feedback we recieevd from the Alpha presentyation and decided on what we woulkd like to accomplish for the next week. We will be working on building our basic environment and focus on getting the interactions to work in circles. Furthermore, our design team will be focusing on creating models and designs for our final room interactions. Lastly, we will be renting a headset this week so we can figure out how it would work with our project because I personally have never used one.
+For this weeks milestone, we were not able to get much done due to workload, submission deadline and on the fact that it was ready week. However, our team discussed on the feedback we received from the Alpha presentation and decided on what we would like to accomplish for the next week. We will be working on building our basic environment and focus on getting the interactions to work in circles. Furthermore, our design team will be focusing on creating models and designs for our final room interactions. Lastly, we will be renting a headset this week so we can figure out how it would work with our project because I personally have never used one.
 
 ### **Successes**
-* The feedback from the alpha presentation really helped us get a clearer ideas on where to head with the project.
+* The feedback from the alpha presentation really helped us get a clearer idea on where to head with the project.
 * We didnt have any particular success directly related to the project but we will be progress a lot more by the next one.
 
 ### **Challenges**
@@ -108,6 +108,7 @@ For this weeks milestone, we were not able to get much done due to workload, sub
 
 ### **Piece of Media**
 1. Task list for the next week
+
 ![image](https://github.com/user-attachments/assets/92ce5b48-8a79-4d63-85c6-7f65180aba0b)
 
 
