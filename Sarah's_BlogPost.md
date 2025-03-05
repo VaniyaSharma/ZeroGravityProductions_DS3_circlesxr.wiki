@@ -1,3 +1,22 @@
+# Milestone 5
+### Brief Overview:
+This week we worked a bit on our tasks. We did not have a meeting but we kept each other updated through texts and sent our progress. I sketched some ideas and collectibles for the first experience, and plan to work on the modelling this weekend.
+
+### Successes:
+We have made some progress on our tasks, both programming and art. We have more detailed arts for each experience.
+
+### Challenges:
+Unfortunately I broke my thumb, and another teammate has a broken ankle :( I plan to get back on track asap and do modelling this weekend.
+
+### Number of hours:
+About 2 hrs.
+
+### Piece of media:
+- Concept art and ideas for Collapse of the Old World experience
+
+![image](https://github.com/user-attachments/assets/c972a205-3ce8-4b0b-be57-1cba2675c7e1)
+
+***
 # Milestone 4
 ### Brief Overview:
 This week we had reading week, and we we're busy and did not get much done, but we had a meeting and talked about the feedback from the proposal and alpha presentation, and discussed goals for next week. 
