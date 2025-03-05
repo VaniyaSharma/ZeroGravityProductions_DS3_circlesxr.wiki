@@ -4,7 +4,7 @@ We met on Sunday to go over the feedback we received on our proposal and present
 As an artist, my next step is to help design all of the objects that will be used in our experiences.
 We spent about an hour in call.
 
-##Milestone 5
+## Milestone 5
 We were not able to meet this week due to the extent of our team who was injured, gone, or busy. It has been a major challenge managing the amount of misfortune that has befallen our team.
 I spent the weekend designing the objects for the musical experience room. I am not particularly well-versed in music writing so I let Vaniya handle that task as she has more experience. I did suggest making it sound hopeful and uplifting, as well as not adding any sharps or flats out side of the key as it would be confusing to users what "# yellow circle" could mean, and what they were supposed to do with the objects.
 I spent about 3 hours overall designing the music room's objects. The music on the mural is simply a place holder to get the idea across.
