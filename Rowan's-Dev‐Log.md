@@ -60,3 +60,13 @@ Successes:
 
 Challenges:
 * Due to schedules and workloads, its hard to accurately predict what we are going to be able to get done for next milestone
+
+# MILESTONE 5
+## MAR 4th, 2025, Time Spent: 1h
+For this week's milestone, regretfully, I have not been able to complete as much as I would like. I spent all of last Tuesday in the hospital with a teammate (13+ hours straight) and since then, I've been pretty emotionally drained and academically burned out. I'm trying my best to get back on track though, because life doesn't slow down. We were not able to have a voice meeting, but we have a plan to move forward.
+
+Successes: We got some progress with some of the art and programming! I was able to get a solid batch of concept art for our Cryo Pod experience, and after Assignment 3 and a midterm for another class, I will be pushing myself to really power through the model work.
+
+Challenges: 2 of our team members have broken bones, one is jetlagged, and I'm burned out, so we're in a bit of a difficult spot, but we're trying our best!
+
+![image](https://github.com/user-attachments/assets/78b0f24c-33a9-41ce-93b4-611647c3d5c3)
