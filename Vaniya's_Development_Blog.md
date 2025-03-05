@@ -94,7 +94,7 @@ Link to repo: https://github.com/VaniyaSharma/ZeroGravityProductions_DS3_circles
 An Intertestig watch : Experience "The Great Wave" in Virtual Reality! | Art Attack Master Works
 https://www.youtube.com/watch?v=3OAAf2Eo1Gs
 
-# **Milestone 3**
+# **Milestone 4**
 ## February 25th, 2025, Hours Spent: 30 mins (appromiately)
 
 For this weeks milestone, we were not able to get much done due to workload, submission deadline and on the fact that it was ready week. However, our team discussed on the feedback we received from the Alpha presentation and decided on what we would like to accomplish for the next week. We will be working on building our basic environment and focus on getting the interactions to work in circles. Furthermore, our design team will be focusing on creating models and designs for our final room interactions. Lastly, we will be renting a headset this week so we can figure out how it would work with our project because I personally have never used one.
@@ -111,5 +111,30 @@ For this weeks milestone, we were not able to get much done due to workload, sub
 
 ![image](https://github.com/user-attachments/assets/92ce5b48-8a79-4d63-85c6-7f65180aba0b)
 
+# **Milestone 5**
+## March 4th, 2025, Hours Spent: 1-2 hours mins (approximately)
 
+For this weeks milestone I was able to get some work done on the development side. I worked on getting the functionality of some user interactions to work overall. I was able to understand the circles framework well by now. I worked on creating a navmesh for boundary collision for the user. I also worked on trying to achieve object collisions with each other and the user interacting with objects to move them. 
+
+### **Successes**
+* The navmesh working was one of the sucesses on my side as we were previpously having many problems regarding it.
+* The design team is working well into designing the individual room experiences and will be working on modelling the same in time for beta.
+
+### **Challenges**
+* I am having sas bit of trouble trying to get the object interaction to work properly. I am trying to use a-frame physics system and also the grabbable, clickable componenets for the object and i am having some trouble.
+* Time constraints is a big challenge I am facing and I have noticed my team as well. This week having musltiple tests and assignments I feel has lead us to not accomplish as much as we wanted for the milestone. I really hope we can manage our time better to incorporate this project well with our other commitments.
+
+### **Plan for next week**
+For the coming week: 
+* I will be getting the vr headset tomorrow so I can start Figure out how to intergrate it into our project. 
+* Over the weekend i am planning on atleast creating our main environment with boundaries and placeholders for all the models, so that before beta we can import the models once the desgin team is finished with them.
+
+
+### **Piece of Media**
+1. Navmesh collision
+
+https://youtu.be/_xXVfnOOboE
+
+2. Design for the cryopod room done by Rowan
+![image](https://github.com/user-attachments/assets/18a35530-5efe-4254-a772-832d65f21500)
 
