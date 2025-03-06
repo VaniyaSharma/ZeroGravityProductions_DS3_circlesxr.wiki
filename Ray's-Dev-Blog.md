@@ -6,7 +6,8 @@ Violet and I hope to meet to further develop the ideas for our experience - her 
 
 I believe my time spent on the project is roughly 10 hours.
 
-I don't have an image for this week's update.
+![image](https://github.com/user-attachments/assets/1391d40a-5c20-4a05-bf35-0a2fd48278e2)
+Some prototyping of the puzzle for experience 3.
 
 
 ***
