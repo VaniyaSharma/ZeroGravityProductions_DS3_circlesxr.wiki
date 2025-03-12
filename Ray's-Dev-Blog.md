@@ -1,3 +1,17 @@
+# Week 7 - March 11th 2025
+
+Not as much progress this week as I'd have liked.
+
+Violet and I did indeed discuss the experience, although that's on the back burner a bit while we prep for the beta presentation. The important thing is getting the puzzle logic down and making it all look nice later. I do think my work on Assignment 3 will be useful for reminding me how A-Frame and JS work together, but I'm still nervous about my lack of experience with CirclesXR.
+
+I believe my time spent on the project is 11 hours.
+
+![image](https://github.com/user-attachments/assets/1391d40a-5c20-4a05-bf35-0a2fd48278e2)
+
+
+
+***
+
 # Week 6 - March 4th 2025
 
 I've missed the last two weeks due to my travel and the reading week break. I am _very_ jet-lagged. :)
