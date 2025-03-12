@@ -13,3 +13,12 @@ I spent about 3 hours overall designing the music room's objects. The music on t
 ![image](https://github.com/user-attachments/assets/46268192-48ad-4a4c-ada4-1d46933c4664)
 ![image](https://github.com/user-attachments/assets/b3000b0d-0acd-4aaa-8c5a-8c9a1980e2b4)
 ![image](https://github.com/user-attachments/assets/303f5d3a-e2c9-4d1a-b5eb-3856e40d4e05)
+
+
+## Milestone 6
+This week I modeled the gems for the music experience. I spent about 2 hours doing so. This week we are going to focus on preparing for the beta presentation. We are going to use the cryopod experience to create a simple interaction where the player picks up an orb in the experience, brings it outside to the pedestal, drops it inside, then plants grow. I will likely work on modelling the plants, as well as texturing the pedestal. I also would like to write the jingle for the music room by next milestone.
+![image](https://github.com/user-attachments/assets/8cf1ea49-759b-49af-a582-4fbe4b4b113c)
+![image](https://github.com/user-attachments/assets/fa248cbc-76da-43ba-98cf-bc46fe5e1699)
+![image](https://github.com/user-attachments/assets/4ead2325-abd3-4442-9e99-24d773558b8b)
+![image](https://github.com/user-attachments/assets/2381db8d-0dca-4545-9045-22c82d355c5b)
+
