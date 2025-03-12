@@ -138,7 +138,7 @@ https://youtu.be/_xXVfnOOboE
 2. Design for the cryopod room done by Rowan
 ![image](https://github.com/user-attachments/assets/18a35530-5efe-4254-a772-832d65f21500)
 
-# **Milestone 5**
+# **Milestone 6**
 ## March 11th, 2025, Hours Spent: 2-3 hours (approximately)
 
 For this weeks milestone I was fianlly able to get our world on Circles!. I have worked on cumulating backend functionality on some user interaction such as picking up and dropping an object by attaching it to the user and changing the environment on collision. Furthermore, the modelling team has worked on creating models for each of the experiences. 
