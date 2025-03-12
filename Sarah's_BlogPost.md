@@ -1,3 +1,21 @@
+# Milestone 6
+### Brief Overview:
+This week we will prepare for our beta presentation. We are going to focus on our second experience for the beta, and slowly work on the other experiences on the side too. The player picks up the orbs and brings them to the pods, then brings the collected item to the pedestal outside. 
+
+### Successes:
+We have some more progress now, and I have made progress on modelling for the first experience.
+
+### Challenges:
+This week has been quite crammed, and it seems all of us have had slower progress because of it, but we are going in the right direction.
+
+### Number of hours:
+About 2 hrs.
+
+### Piece of media:
+- One of the house models for first experience
+![image](https://github.com/user-attachments/assets/3989ef50-131d-48ea-bbe8-77b00c893203)
+
+***
 # Milestone 5
 ### Brief Overview:
 This week we worked a bit on our tasks. We did not have a meeting but we kept each other updated through texts and sent our progress. I sketched some ideas and collectibles for the first experience, and plan to work on the modelling this weekend.
