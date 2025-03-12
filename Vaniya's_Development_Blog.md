@@ -138,3 +138,37 @@ https://youtu.be/_xXVfnOOboE
 2. Design for the cryopod room done by Rowan
 ![image](https://github.com/user-attachments/assets/18a35530-5efe-4254-a772-832d65f21500)
 
+# **Milestone 5**
+## March 11th, 2025, Hours Spent: 2-3 hours (approximately)
+
+For this weeks milestone I was fianlly able to get our world on Circles!. I have worked on cumulating backend functionality on some user interaction such as picking up and dropping an object by attaching it to the user and changing the environment on collision. Furthermore, the modelling team has worked on creating models for each of the experiences. 
+For the beta, our team has decided to focus on the cryo-pod experience where the user pick up an orb ands places it on the pedestal to see the world around them change. I will be working on setting up the environment on circles while rowan will finish the models for the houses and the orbs and if possible the cryo-pod.
+
+### **Successes**
+* Getting our environmnet on circles was one success!
+* The design team is working well into modelling the individual room experiences and the different elements required.
+* We are done with modelling the orbs, the house and the pedestals and the pond.
+* I was having trouble with the a-frame physics system but I was able to get it working.
+* I have also rented out the VR headsets finally!
+* Lastly, we have the core functionality code we need for our beta demo to work we just need to now compile it all together in circles, which I am currently working on right now.
+
+### **Challenges**
+* I think time has been our biggest challenge for our team. Due to assignments and test piling up at the same time it is a bit difficult for us to be ahead of things. Due to this, we are not as on schedule as I would like us to be. But hopefully after beta we can get up to speed.
+
+### **Plan for next week**
+For the rest of the week and coming week:  
+* I plan on creating our basic neighbourhood environment and the cryo-pod experience and interaction in circles by Beta presentation.
+* I will be working with the VR headsets to understyand and integrate them into our project
+* The modelling team will be working on finishing their respective models for the different experiences we have.
+
+
+### **Piece of Media**
+1. Our world on circles
+
+![image](https://github.com/user-attachments/assets/1cfbdfbe-7bca-4e0e-89a7-af1ec3c46778)
+
+2. Models for the orbs done by Rowan
+![image](https://github.com/user-attachments/assets/5259bcea-bc74-4c1e-b46c-b758747011d5)
+
+
+
