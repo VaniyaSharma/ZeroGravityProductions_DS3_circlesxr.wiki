@@ -77,6 +77,8 @@ Challenges:
 
 ![image](https://github.com/user-attachments/assets/78b0f24c-33a9-41ce-93b4-611647c3d5c3)
 
+***
+
 # MILESTONE 6
 ## MAR 11th, 2025, Time Spent: 2-3h
 For this week's milestone, we're preparing for our beta! With all the other due dates around this past week or two, we havent been super productive, but I managed to make some progress on the modeling side! I have some concept models for our Cryo Pod game, and I plan to work on more assets for it tonight! 
