@@ -76,3 +76,17 @@ Challenges:
 * 2 of our team members have broken bones, one is jetlagged, and I'm burned out, so we're in a bit of a difficult spot, but we're trying our best!
 
 ![image](https://github.com/user-attachments/assets/78b0f24c-33a9-41ce-93b4-611647c3d5c3)
+
+# MILESTONE 6
+## MAR 11th, 2025, Time Spent: 2-3h
+For this week's milestone, we're preparing for our beta! With all the other due dates around this past week or two, we havent been super productive, but I managed to make some progress on the modeling side! I have some concept models for our Cryo Pod game, and I plan to work on more assets for it tonight! 
+
+Successes: 
+
+* Made actual modeling progress, despite the sheer amount of obstacles in our team's way of making progress (broken bones, hospital visits, burnout and exhaustion, due dates, etc).
+
+Challenges:
+
+* I will admit, its getting harder for our group to stay efficient at this point in the term, and due to DS3A3, our CG Term Project milestone, and other assignments, we are not nearly as on schedule as I would like.
+
+![image](https://github.com/user-attachments/assets/7a439959-f756-4732-9120-04336cf06721)
