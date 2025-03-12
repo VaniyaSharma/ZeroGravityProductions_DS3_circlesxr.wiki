@@ -13,6 +13,7 @@ About 2 hrs.
 
 ### Piece of media:
 - One of the house models for first experience
+
 ![image](https://github.com/user-attachments/assets/3989ef50-131d-48ea-bbe8-77b00c893203)
 
 ***
