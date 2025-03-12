@@ -12,7 +12,7 @@ This week has been quite crammed, and it seems all of us have had slower progres
 About 2 hrs.
 
 ### Piece of media:
-- One of the house models for first experience
+- One of the building models for first experience
 
 ![image](https://github.com/user-attachments/assets/3989ef50-131d-48ea-bbe8-77b00c893203)
 
