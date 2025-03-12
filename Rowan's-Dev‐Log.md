@@ -81,7 +81,7 @@ Challenges:
 
 # MILESTONE 6
 ## MAR 11th, 2025, Time Spent: 2-3h
-For this week's milestone, we're preparing for our beta! With all the other due dates around this past week or two, we havent been super productive, but I managed to make some progress on the modeling side! I have some concept models for our Cryo Pod game, and I plan to work on more assets for it tonight! 
+For this week's milestone, we're preparing for our beta! With all the other due dates around this past week or two, we havent been super productive, but I managed to make some progress on the modeling side! I have some concept models for our Cryo Pod game using some sketchfab models, and I plan to work on more assets for it tonight! 
 
 Successes: 
 
