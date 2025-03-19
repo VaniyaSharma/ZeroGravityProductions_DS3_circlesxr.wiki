@@ -9,7 +9,7 @@ We have done a good amount of work. We got some our our interactions working, mo
 I hope we will have time to complete the first experience too, alongside the other 2 we are prioritizing because I feel like it has a powerful message that relates to the New Suns project.
 
 ### Number of hours:
-About 5-6 hrs.
+About 6 hrs.
 
 ### Piece of media:
 
