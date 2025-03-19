@@ -1,3 +1,23 @@
+# Milestone 7
+### Brief Overview:
+This last week we had our beta presentation. We managed to get what we wanted to get done for the beta, which was finish the hub world and get our cryo world experience going. 
+
+### Successes:
+We have done a good amount of work. We got some our our interactions working, modelers worked on different models for the experiences, and things are starting to come along together. I made changes to the pond model, UV mapped and textured it. Also textured the pro-topian houses. 
+
+### Challenges:
+I hope we will have time to complete the first experience too, alongside the other 2 we are prioritizing because I feel like it has a powerful message that relates to the New Suns project.
+
+### Number of hours:
+About 6 hrs.
+
+### Piece of media:
+
+![image](https://github.com/user-attachments/assets/f5a19e0d-020e-4643-a911-8ca5b44c8513)
+![image](https://github.com/user-attachments/assets/d1dad46d-c57e-46c3-a085-eb8220618dd9)
+![image](https://github.com/user-attachments/assets/28ace12d-f6a0-4f60-a43c-315c9cef3fa9)
+
+***
 # Milestone 6
 ### Brief Overview:
 This week we will prepare for our beta presentation. We are going to focus on our second experience for the beta, and slowly work on the other experiences on the side too. The player picks up the orbs and brings them to the pods, then brings the collected item to the pedestal outside. 
