@@ -1,3 +1,22 @@
+
+# Week 8 - March 18th 2025
+
+The Beta went well last week! We were so nervous.
+
+After my discussion with Anthony, he made an update to Circles that demonstrated the fire=on URL passing at the Campfire world. Very helpful. I'm happy to say I now have the URL passing of the carry parameter working.
+
+Unfortunately, the big hurdle now is figuring out the following:
+![image](https://github.com/user-attachments/assets/8dcf185d-10a1-43f0-9aef-15f1874c50f5)
+
+Likely need to consult with Akhil and merge our branches again - and based on our prior attempts at this, consult with Anthony as well.
+
+I believe my time spent on the project is about 20 hours now.
+
+![image](https://github.com/user-attachments/assets/fadc11ab-5e86-4f5a-9101-ea90c154c730)
+
+
+***
+
 # Week 7 - March 11th 2025
 
 Not as much progress this week as I'd have liked.
