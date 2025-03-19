@@ -92,3 +92,18 @@ Challenges:
 * I will admit, its getting harder for our group to stay efficient at this point in the term, and due to DS3A3, our CG Term Project milestone, and other assignments, we are not nearly as on schedule as I would like.
 
 ![image](https://github.com/user-attachments/assets/7a439959-f756-4732-9120-04336cf06721)
+
+***
+
+# MILESTONE 7
+## MAR 18th, 2025, Time Spent: 4h
+This past week, we had our beta presentation! We managed to "lock in" and power through a whole lot of stuff for our beta, so we've made some significant progress compared to the last couple milestones! I made some basic model block outs for the Cryo Pod game, the seed item carried around from world to world, and 
+
+Successes:
+* We all managed to get a lot done, powering through what we needed for the beta, even with a midterm the day before. 
+
+Challenges:
+* A few issues prevented us from really nailing down all the features for our Beta (like the URL passing that Ray was working on), and Akhil still being away caused our pipeline to continue to be slower then it would be to get things done.
+
+![image](https://github.com/user-attachments/assets/ecec8ad4-2faa-4f51-b304-f2a965dbfaae)
+![image](https://github.com/user-attachments/assets/95d24fcd-e2f1-452e-846a-cf04c01d7ef4)
