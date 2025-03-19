@@ -171,4 +171,44 @@ For the rest of the week and coming week:
 ![image](https://github.com/user-attachments/assets/5259bcea-bc74-4c1e-b46c-b758747011d5)
 
 
+# **Milestone 7**
+## March 18th, 2025, Hours Spent: 5-6 hours (approximately)
 
+For this weeks milestone, we worked on our beta presentation that was on Friday. We worked on creating a minimal viable product on circles. For our progress, we created our main environmnet for the neighbourhood and succesfully loaded the models for the houses. We got the set up for one of our expereinces working ( cryo-pod), we had an issue in out url passing and object collision however we figured out the issues with the bugs and will be implementing the same during this week. We also have a tree animation to create an instance of a changing environment as the user places a seed on the pedestal. 
+
+### **Successes**
+* So far our biggest success is getting our interactions working on circles and having our main environment built.
+* We also have a clear idea of how we will be dividing our experiences into the differetn houses. We have the transiiton to one experience working and out team memebers are actively working on developing the other two so that I can add them to the circles environment.
+* Our modeller worked really hard to created proper models that were optamized enough to be able to run on different platforms. This saved us a lot of time trying to optamise the scene and make the load time fast.
+* We have also identified our issue and either have solution for them or are working on them currently. 
+* Lastly, we are working withim our scope and we should be able to finish our project in time :))
+
+### **Challenges**
+* While time has been a challenge, hopefully we can do a better job since this week is relatively lighter in terms of the number of commitments.
+* HMD testing is another challenge as we havent been able to test the VR headsets and discuss on how we would handle different movement controls for the different platforms.
+
+### **Plan for next week**
+For the rest of the week and coming week:  
+* I plan on working on creating nad creating the layout of the remaining expereinces in circles.
+* I will be working on changing the layout of the main environment and create the necessary links to allow the user to travel from one experience to another. 
+* Lastly, I will be working on the lighting and the overall ambience of the experience and also add some environment music.
+* The modelling team will be working with respective developers on finishing their respective experiences.
+
+
+### **Piece of Media**
+1. Our progress for Beta Presentation - Our project! (demo done by akhil)
+https://www.youtube.com/watch?v=7Dfl_84flEc
+
+2. The models created so far
+* The houses modelled:
+
+![image](https://github.com/user-attachments/assets/70344fd7-c7b9-4aaf-beb9-27de7102d4b1)
+![image](https://github.com/user-attachments/assets/3087d092-0d64-4c1e-8f16-9f3ef2ca6d57)
+
+* Pedestal and Pond models:
+![image](https://github.com/user-attachments/assets/f3c5d98d-acef-4730-8ff7-b87a73b457f1)
+![image](https://github.com/user-attachments/assets/64e4ea4e-37c0-47f5-b1bc-6c0b0e848937)
+
+* Experience models:
+![image](https://github.com/user-attachments/assets/466e41e1-0c49-4309-9a01-5c9a78d8b442)
+![image](https://github.com/user-attachments/assets/0eed2aa2-7ee2-42cf-8469-ed30659e5c09)  
