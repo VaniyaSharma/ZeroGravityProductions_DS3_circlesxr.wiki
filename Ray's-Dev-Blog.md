@@ -1,4 +1,20 @@
 
+***
+
+# Week 9 - March 25th 2025
+
+Progress! Crossed those top two 'to-do's off my list.
+
+![image](https://github.com/user-attachments/assets/4e6f19dc-8012-4367-a8e1-3a49abee8fd3)
+
+While there's still some work to do with the carrying and URL passing (notably, if we want to pass the hub world's status as a URL, and ensuring the URL changes when the seed is placed on the pedestal), my primary focus now is shifting to the melody experience.
+
+I will sit down with Violet tomorrow and get a better idea of what the environment should look like, and the models needed for that. I plan to spend the rest of the time tomorrow getting the logic down. So long as it works as intended, visuals come afterwards.
+
+I believe my time spent on the project is about 22 hours now.
+
+***
+
 # Week 8 - March 18th 2025
 
 The Beta went well last week! We were so nervous.
