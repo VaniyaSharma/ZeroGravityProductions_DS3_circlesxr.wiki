@@ -29,8 +29,14 @@ This week I modeled the gems for the music experience. I spent about 2 hours doi
 ## Milestone 7
 This was the week of the beta presentation. I worked on UV mapping and texturing the pedestal and the houses. I spent about 6-8 hours working on the textures. I also took some time to write a little jingle for the music experience.
 My biggest problem was UV mapping the houses. I am quite inefficient at it so it took me a very long time. It was also my first time using Substance Painter, so I had to learn it with the help of my teammates. 
-I feel the beta presentation could have went better, but I'm not entirely unhappy with how it went. I certianly want to spend more time preparing for the final presentation. This next week I will make all of the textures for the music experience. 
+I feel the beta presentation could have went better, but I'm not entirely unhappy with how it went. I certainly want to spend more time preparing for the final presentation. This next week I will make all of the textures for the music experience. 
 
 ![image](https://github.com/user-attachments/assets/957cae6e-511e-4544-b37c-0d6e0700963e)
 ![image](https://github.com/user-attachments/assets/fc82c092-fb1d-4b95-bb95-0c8f14547432)
+
+## Milestone 8
+I finished all of the music experience models and textures this week! I downloaded a couple of sketchfab models of stalactites and modeled the cave. I spent about 8 hours finishing the models and textures. Next I will likely help with the cryopod experience, then help with anything else that needs me.
+Here is a quick mock-up with the textures and models I made/downloaded
+
+![image](https://github.com/user-attachments/assets/52015d2b-61dd-4195-939e-d763d907a36b)
 
