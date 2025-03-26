@@ -9,7 +9,7 @@ The programming side has made a lot of progress. The music experience design is 
 Some members have not been feeling well.
 
 ### Number of hours:
-About 1 hr.
+About 1-2 hrs.
 
 ### Piece of media:
 
