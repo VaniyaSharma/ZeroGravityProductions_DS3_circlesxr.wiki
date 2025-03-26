@@ -107,3 +107,15 @@ Challenges:
 
 ![image](https://github.com/user-attachments/assets/ecec8ad4-2faa-4f51-b304-f2a965dbfaae)
 ![image](https://github.com/user-attachments/assets/95d24fcd-e2f1-452e-846a-cf04c01d7ef4)
+
+# MILESTONE 8
+## MAR 25th, 2025, Time spent: 2h+
+This past week was just kinda working! Chipping away at the model work and programming tasks as a team. Some of the VERY major things are fully in place now, so we're narrowing down to the more specific aspects. I have been focusing on full remodels for the Cryo Pod game (so we aren't using that SUPER high poly person model now). Im currently in the process of UVing and the beginning of textures!
+
+Successes:
+* Pretty happy with the new models! I feel like they match pretty well with the style we're going for.
+
+Challenges: 
+* Other than the 2 people with broken bones, one of our team members now also has the flu and can't work for more than an hour at a time! Our group really is cursed, huh.
+
+![image](https://github.com/user-attachments/assets/cffa3b19-1b7d-4274-8164-e9df6d91290e)
