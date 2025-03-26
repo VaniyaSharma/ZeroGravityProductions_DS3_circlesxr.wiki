@@ -1,3 +1,21 @@
+# Milestone 8
+### Brief Overview:
+This last week we were improving the details with our current ideas. We tested on different platforms and its working good.
+
+### Successes:
+The programming side has made a lot of progress. The music experience design is complete and just needs to have the prograsmming part of it done, the cryo-pod experience design also made progress and now we will start to focus on improving that experience. I added more design to the pro-topian houses and items like wind turbines and solar panels to the houses. Planning to add an arch sign in the suburb with the village name.
+
+### Challenges:
+Some members have not been feeling well.
+
+### Number of hours:
+About 1 hr.
+
+### Piece of media:
+
+VR interaction by Vaniya
+https://github.com/user-attachments/assets/b8e3cfd4-1401-45f2-8bb6-6d2f2978c3be
+***
 # Milestone 7
 ### Brief Overview:
 This last week we had our beta presentation. We managed to get what we wanted to get done for the beta, which was finish the hub world and get our cryo world experience going. 
