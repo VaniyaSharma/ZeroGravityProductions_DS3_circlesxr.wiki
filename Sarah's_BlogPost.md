@@ -1,6 +1,6 @@
 # Milestone 8
 ### Brief Overview:
-This last week we were improving the details with our current ideas. We tested on different platforms and its working good.
+This last week we were improving the details with our current ideas. We tested on different platforms and its working good. The environment is coming together nicely.
 
 ### Successes:
 The programming side has made a lot of progress. The music experience design is complete and just needs to have the prograsmming part of it done, the cryo-pod experience design also made progress and now we will start to focus on improving that experience. I added more design to the pro-topian houses and items like wind turbines and solar panels to the houses. Planning to add an arch sign in the suburb with the village name.
@@ -14,6 +14,7 @@ About 1 hr.
 ### Piece of media:
 
 VR interaction by Vaniya
+
 https://github.com/user-attachments/assets/b8e3cfd4-1401-45f2-8bb6-6d2f2978c3be
 ***
 # Milestone 7
