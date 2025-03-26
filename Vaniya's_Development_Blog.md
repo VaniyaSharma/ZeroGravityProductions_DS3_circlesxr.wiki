@@ -212,3 +212,33 @@ https://www.youtube.com/watch?v=7Dfl_84flEc
 * Experience models:
 ![image](https://github.com/user-attachments/assets/466e41e1-0c49-4309-9a01-5c9a78d8b442)
 ![image](https://github.com/user-attachments/assets/0eed2aa2-7ee2-42cf-8469-ed30659e5c09)  
+
+# **Milestone 8**
+## March 25th, 2025, Hours Spent: 3-4 hours (approximately)
+
+For this weeks milestone, we worked on refineing our overall environemtnb and getting the inetractions for our individual expereinces working, and we worked on getting our experience working on the different platforms (mobile and HMD). We teamed up one designer with one developer to work on each of our three experiences. I and Sarah will be working on the "Collapse of the world" expereince, Akhil and Rowan will be working on the Cryo-pod experience, and Ray and Violet will be working on the music experience. While we divided our work in this manner we constanstly update each other on how our work is ghoing and help out whenever anyone is stuck in development or modelling. 
+
+I am currently working on the VR functionality to work, so far the interaction work in VR , we are able to pick up a seed and place it on the pedestal using the controls and teleport to an experince and move aorund using the Joystick. I am working on adding the green movement pads for better accessibility and I will be changing the layout of the hub world. Finally, I am working on the overall lighting of the world so that the user can press a button to turn on the lights of the neighbourhood when they enter the experience.
+
+### **Successes**
+* We are finally making good progress on our project. We have finally tested our all three platforms and they work well we are currently trying to get the movement control to work for mobile, the movement works for VR so far.
+* Another success is out loading tim,e on multiple platforms, our modellers have done a good job in making sure they are low poly but detailed enough!
+* We also have URL passing working - done by Ray- so that wthye user can carry a seed from one world and take it to another.
+* We are also working at a decent pace and should be able to get this project done in time :) 
+
+### **Challenges**
+* This week a big challenge for me has been my health, I had fallen sick this weekend which slowed me down a bit.
+
+### **Plan for next week**
+For the rest of the week and coming week:  
+* This week I plan on finishing the following taks: I will be finishing laying out the green movement pads around our expeirnce and finish the main hub world interactions such as, lighting, creating the remaining portals and get the overall world to look finished.
+* Next week : I will be working on with sarah on the "Collapse of tyhe world" experience. We are planning on making it a mainly learning experience with little to no game-like tasks.
+* I will also be working on sound for our experience.
+
+### **Piece of Media**
+1. VR testing with our world and the interactivity
+https://youtu.be/V9bsc1VyDMQ
+
+2. Cave painting Violet made for music experience:
+
+![image](https://github.com/user-attachments/assets/4977d3ec-93a6-4557-a590-4b182b321d6d)
