@@ -92,3 +92,42 @@ Current challenges
 
 ## 1 piece of media
 None to proivde
+***
+
+***
+Milestone 8
+Hello!!! I'm finally back, I was going through alot of things after the hospital that included surgery and recovery but I'm back and I've been working alot.
+
+So, Many things to cover!
+
+1. I'm not sure if my other team members mentioned this but I got the pickup working and networked! 
+
+https://github.com/user-attachments/assets/5faf84bc-23e8-4ba8-85d6-d0ec903bbc3b
+
+I've also managed to get it to trigger events which was helpful for Ray to work on getting to go between worlds
+![image](https://github.com/user-attachments/assets/f926c469-31ac-436d-b2e5-6460759c2983)
+
+2. I've been working on a modular pickup and dropping spot that locks certain items within like the seed in the video or orbs for other experience. Although I have it working, there are some issues I've recently encountered such as it not working with other users other than the first person who logged in:
+
+https://github.com/user-attachments/assets/4a7814ed-eb73-45fb-8f5b-a19b1ee52887
+
+3. I adjusted the object pickup UI to be not be obstructed by other objects as that was causing many issues when I had other people try out the pickup feature.
+
+https://github.com/user-attachments/assets/c46a7ad5-f248-4094-93fb-4274a42a9023
+
+4. Mobile Integration works! Although not implemented yet, our group might be thinking about adding a touchpad for movement for mobile devices.
+
+
+https://github.com/user-attachments/assets/fc50fb0d-5f0b-4f3f-a2a7-c990b8dcc810
+
+
+5. Another issue I noticed that users were still able to see each other even though they are in different experience, which is something we plan on tackling later.
+![image](https://github.com/user-attachments/assets/46c3f9e0-5757-4a20-a2a4-6cb209a66bb4)
+![image](https://github.com/user-attachments/assets/ce091a4a-9ac9-48eb-8e47-fd17245563d1)
+
+
+A lot progress to make and issues to solve but it can't be a group project with challenges.
+
+The time spent in this project since last milestone has been about 11 hours.
+
+Stay safe, don't slip on ice.
