@@ -131,3 +131,21 @@ A lot progress to make and issues to solve but it can't be a group project with 
 The time spent in this project since last milestone has been about 11 hours.
 
 Stay safe, don't slip on ice.
+
+***
+
+***
+
+# **Milestone 9**
+
+Not a lot of progress has been made as I'm waiting for some model finalizations and been pretty busy with school work/job search while also travelling between cities.
+
+The current plan for me is to work on the cryo-pod experience: The backend logic and simple changes to general gameplay/movement. I'm discussing with Rowan on how the entire cryo-pod experience will flow through for users.
+
+## Number of hours spent on the project:
+
+3 hours 
+
+***
+
+***
