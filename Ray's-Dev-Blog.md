@@ -1,6 +1,21 @@
 
 ***
 
+# Week 10 - April 1st 2025
+
+Happy April fools!
+
+![image](https://github.com/user-attachments/assets/ffec429c-6f38-4fb3-8625-f3f117e5d337)
+
+
+Violet and I have both completed our parts of the melody experience. The logic and scene are separate, and once I get her scene working I'm integrating them. Hopefully tomorrow.
+
+Then I can focus on wrapping up loose ends and helping where needed. Yay :)
+
+I estimate the time spent is ~25 hours now.
+
+***
+
 # Week 9 - March 25th 2025
 
 Progress! Crossed those top two 'to-do's off my list.
