@@ -40,3 +40,13 @@ Here is a quick mock-up with the textures and models I made/downloaded
 
 ![image](https://github.com/user-attachments/assets/52015d2b-61dd-4195-939e-d763d907a36b)
 
+## Milestone 9
+The final milestone before the project's completion.
+This week I set up the music cave scene for Ray to work on. I had a lot of problems running circles, and after about 3 hours of trying and failing, I gave up and set up a scene separately for Ray to merge with the logic and circles later.
+I also modeled a reception desk, bowl/pedestal, and textured an orb for the reception office, as well as set up that scene too. I probably spend at least 12 hours this week working on everything. This following week is just finishing touches and helping with anything my teammates need.
+
+![image](https://github.com/user-attachments/assets/866acbad-bb2a-42be-9a5e-bf3b25c701c7)
+
+![image](https://github.com/user-attachments/assets/85603166-93e0-4ab2-9e8e-7c3e43c30ade)
+
+![image](https://github.com/user-attachments/assets/0d0459ac-9700-4a77-acc6-ce83fce74263)
