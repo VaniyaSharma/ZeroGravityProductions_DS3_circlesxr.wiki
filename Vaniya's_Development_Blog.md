@@ -242,3 +242,27 @@ https://youtu.be/V9bsc1VyDMQ
 2. Cave painting Violet made for music experience:
 
 ![image](https://github.com/user-attachments/assets/4977d3ec-93a6-4557-a590-4b182b321d6d)
+
+
+# **Milestone 9**
+## April 1st, 2025, Hours Spent: 3-4 hours (approximately)
+
+For this weeks milestone, I worked on getting the main hub running in terms of appearance, I worked on lighting and added lamps to the neighbourhood. I created a new js script for the lighting mechanism so that when the user enters the main hub they can control the loght of the neighbourhood using a button. We are also creating a small tutorial experience where the user can pck up an orb and place it in a bowl to go from the recption to the main hub, as well as learn how to manipulate objects. 
+
+### **Successes**
+* I have gotten the light to work for the main environment.
+
+### **Challenges**
+* We made a big change last minute which hopefully dosent slow us down.
+* The progress on models has been a bit slow due to which development is also a bit slow since now more than functionality it is positioning everything respective to models
+* We had to create a new nav mesh for our experience which is not working so I will be working with Rowan to get it fixed
+
+### **Plan for next week**
+For the rest of the week and coming week:  
+* I will be finishing the main hub environment hopefully I can get the models in time. I will be working on getting the reception set up and adding sound to our environment.
+
+### **Piece of Media**
+1. Lamp added to our experience:
+![image](https://github.com/user-attachments/assets/0a8aa6db-65fd-4664-8462-b5ee087e0d64)
+
+
