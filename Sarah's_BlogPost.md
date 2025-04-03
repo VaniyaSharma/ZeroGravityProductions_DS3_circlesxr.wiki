@@ -1,3 +1,24 @@
+# Milestone 9
+### Brief Overview:
+This past week we have been just finalizing what we have and tweaking things. Teammates wanted to change some things in hub world so I made them.
+
+### Successes:
+Prioritized experiences should be done now, programming part for the cryo-pod is being worked on. I have modelled new things for the hub world. I have been helping Vaniya work on this too.
+
+### Challenges:
+It's the end of the term so a lot of things are wrapping up and it's been some work. We ended up deciding to do the first experience so I will be working on that this weekend and modeling the environment and pieces. It's a bit late now so I feel a bit overwhelmed with the tasks and also other classes' work.
+
+### Number of hours:
+About 6 hrs.
+
+### Piece of media:
+- some stuff from the environment
+
+![image](https://github.com/user-attachments/assets/f3956981-2fa7-42b5-8840-5e0756f446af)
+![image](https://github.com/user-attachments/assets/5a1c579d-ab46-4f5a-9e70-079dc0e3fb32)
+![image](https://github.com/user-attachments/assets/2c9da4d1-604e-45b5-9a5e-84bfda18c457)
+
+***
 # Milestone 8
 ### Brief Overview:
 This last week we were improving the details with our current ideas. We tested on different platforms and its working good. The environment is coming together nicely.
