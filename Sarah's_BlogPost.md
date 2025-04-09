@@ -1,3 +1,9 @@
+# Milestone 10 - Postmortem
+
+Everything has been going good. The cryo-pod experience and reception is fully done now, the music experience needs to be put together. We are wrapping up everything now and just have final touches left and the presentation. It was fun working on this project with this team.
+
+***
+
 # Milestone 9
 ### Brief Overview:
 This past week we have been just finalizing what we have and tweaking things. Teammates wanted to change some things in hub world so I made them.
@@ -6,7 +12,7 @@ This past week we have been just finalizing what we have and tweaking things. Te
 Prioritized experiences should be done now, programming part for the cryo-pod is being worked on. I have modelled new things for the hub world. I have been helping Vaniya work on this too.
 
 ### Challenges:
-It's the end of the term so a lot of things are wrapping up and it's been some work. We ended up deciding to do the first experience so I will be working on that this weekend and modeling the environment and pieces. It's a bit late now so I feel a bit overwhelmed with the tasks and also other classes' work.
+It's the end of the term so a lot of things are wrapping up and it's been some work and that has caused a sense of overwhelm.
 
 ### Number of hours:
 About 6 hrs.
