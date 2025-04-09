@@ -135,3 +135,15 @@ Challenges:
 * Some disagreements between team members, and some things being changed significantly _way_ too late in the project. I understand that the changes are good, but I wish we figured these out earlier.
 
 ![image](https://github.com/user-attachments/assets/dc726dd4-0509-48cb-8106-c14bbb835756)
+
+# MILESTONE 10 (POSTMORTEM)
+## APR 8th, 2025, Time Spent: 1h+
+This whole project was fun! Difficult, but fun. It felt like a miniature capstone project, with real stakes and a much more serious and real-world client scenario. We still are ironing out a few things as of writing this, which is a little annoying so late into the process, but we'll manage. 
+
+Successes: 
+* I think we were pretty efficient with getting things done, considering the fact that our team was effectively cursed (broken bones, jetlag, the flu, incredible burnout, etc.) We made a cool project, we split our team up effectively, and we handled each task well.
+
+Challenges:
+* Other than "The Curse" as previously mentioned, our team had a LOT of disagreements. Various team members kept suggesting things really late into the design process, causing us to make serious changes when we should have just been focusing on the ideas we already had. 
+
+![image](https://github.com/user-attachments/assets/d1280d56-30c7-4be2-a45c-48196a0ade64)
