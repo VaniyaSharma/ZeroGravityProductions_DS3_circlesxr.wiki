@@ -1,3 +1,15 @@
+# Week 11 - April 8th 2025
+
+Good evening! This the Postmortem update.
+
+The melody game is complete and working - it took some time to figure out what was causing some of my issues, but I got the layout added to Circles and changed a few things for user accessibility.
+
+All we have left at the moment is bug fixing, tweaks, and preparing for the presentation.
+
+![image](https://github.com/user-attachments/assets/550d260a-faa8-4483-8f87-d664e6df59cb)
+
+
+I estimate the time spent is closer to 30 hours now. Honestly though, I struggle with gauging time spent on projects so take this whole metric with a grain of salt.
 
 ***
 
