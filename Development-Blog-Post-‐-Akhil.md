@@ -149,3 +149,9 @@ The current plan for me is to work on the cryo-pod experience: The backend logic
 ***
 
 ***
+
+Heyo! This the Postmortem update.
+
+The backend logic for the Cryo pod game is done, some model issues need to be referred.
+
+A WebXR-based interactive experience inspired by New Suns by Artengine. The project is structured around three immersive levels—Cryo Pod, The Great Undoing, and The Exchange of Memories—each exploring themes of transformation, environmental renewal, and shared human experience. Users interact through gestures, object manipulation, and collaborative puzzles. Development follows a 9-week milestone plan, covering WebXR integration, core mechanic implementation, collision systems, and final deployment. The experience aims to offer a hopeful and engaging vision of the future aligned with Solarpunk and Pro-topian ideals.
