@@ -50,3 +50,12 @@ I also modeled a reception desk, bowl/pedestal, and textured an orb for the rece
 ![image](https://github.com/user-attachments/assets/85603166-93e0-4ab2-9e8e-7c3e43c30ade)
 
 ![image](https://github.com/user-attachments/assets/0d0459ac-9700-4a77-acc6-ce83fce74263)
+
+## Postmortem
+This is my final reflection on the project as a whole. I learned a lot by working on this project. This was the largest scale project I have worked on to date. It was also unique in the sense where I typically work more on the programming side, while this time I focused almost entirely on the art. I picked up Substance Painter 3D for the first time for this project, as well as had to learn the Maya to Substance Painter to Blender to AFrame pipeline, which felt impossible to remember at the start, but soon became second nature.
+I am very happy to get to work with the team I did. They are all incredibly talented and creative individuals, and it was an honour bringing this assignment to life with them. There were challenges of course, everyone's heard many times about all the broken bones and burnout our team experienced. There were also issues scheduling team meetings as every single course had a group meeting so all of our available time was already taken by other classes.
+I am happy with our finished product. I can't help but feel like everyone blew us out of the water after seeing all their presentations (especially after how disastrous our demo was) but I believe that is just the nature of creating things. You will always see every single mistake, flaw, thing you wanted to finish but couldn't, which nobody else ever really notices.
+I'm especially proud of how the music experience turned out. I've played music instruments for most of my life, but was always hesitant to write any music. It may be an extremely simple jingle, but hearing it play out in game with all the models I worked so hard on, it made me tear up a little bit.
+According to my previous estimates, I spent 36 hours working on the project. This is not including any of the work I have done in the time between Milestone 9 and the presentation though
+
+Thank you for a wonderful class, and a wonderful opportunity!!
